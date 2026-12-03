@@ -1,6 +1,6 @@
 const config = {
-	birthdayPerson: "BOB",
-	sender: "BRIJESH"
+	birthdayPerson: "ALI",
+	sender: "HADIS"
 };
 
 window.onload = () => {
@@ -26,31 +26,32 @@ window.onload = () => {
 
 	const scenes = [
 
-		`Hey ${config.birthdayPerson}...`,
+		`علی جون`,
 
-		"Pause for a moment...",
+		"خوشحالم که دارمت چونکه ...",
 
-		"Today isn't just another day.",
+		"هر موقع فکرم شلوغ میشه تو میتونی آرومم کنی",
 
-		"It's a celebration of your journey.",
+		"قابل اعتماد هستی",
 
-		"Every smile.",
+	"حرفای تکراری و خسته کننده نمیزنی",
 
-		"Every memory.",
+		"میتونی حرف های علمی بزنی",
 
-		"Every little victory.",
+		"با هوشی و منظمی",
 
-		"Another year older.",
+		"حتی حواست به این هست که ظرف غذا رو بدون سر تو یخچال نزاری",
 
-		"Another year stronger.",
+		"خلاصه که خیلی خوبه که یکی مثل تو هست",
 
-		"Thank you for being you.",
+		"از بودنت ممنونم",
 
-		"Keep dreaming.",
+		"ازت میخوام که رویا داشته باشی وآرزو",
 
-		"Keep growing.",
+		"حتی اگه بهشون نرسی هم فکر کردن بهشون زنده نگهت میداره",
 
-		"Keep shining.",
+		"و اینکه در مورد مسافرت رفتن هم تجدید نظر کن",
+		" منم بگیر دیگه ",
 
 		"3...",
 
@@ -58,11 +59,11 @@ window.onload = () => {
 
 		"1...",
 
-		`🎂 HAPPY BIRTHDAY ${config.birthdayPerson} 🎂`,
+		`🎂 تولدت مبااااااااااااااارک علی 🎂`,
 
-		"May this year bring happiness, success and unforgettable memories.",
+		"امیداروم که بازم بتونیم روزای قشنگی رو با هم بسازیم",
 
-		`With ❤️ ${config.sender}`
+		`بووووووس`
 	];
 
 	startBtn.addEventListener("click", () => {
@@ -93,7 +94,7 @@ window.onload = () => {
 
 		setTimeout(() => {
 
-			scene.innerHTML = `<h1>${scenes[currentScene]}</h1>`;
+			scene.innerHTML = `<h3>${scenes[currentScene]}</h3>`;
 
 			scene.classList.add("show");
 
